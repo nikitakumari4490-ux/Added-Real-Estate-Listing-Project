@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Real Estate Platform</title>
+<style>
+    body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#333;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.hero{
+background:linear-gradient(#89f7fe,#66a6ff);
+padding:80px;
+text-align:center;
+}
+
+.hero input{
+padding:10px;
+width:200px;
+}
+
+.hero button{
+padding:10px 20px;
+}
+
+.property-container{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.property{
+background:white;
+padding:15px;
+width:250px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.property img{
+width:100%;
+border-radius:10px;
+}
+
+form{
+text-align:center;
+padding:40px;
+}
+
+form input, textarea{
+width:250px;
+padding:10px;
+margin:10px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Dream Homes</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#properties">Properties</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Find Your Dream Home</h2>
+<input type="text" id="search" placeholder="Search by city...">
+<button onclick="searchProperty()">Search</button>
+</section>
+
+<section id="properties">
+<h2>Property Listings</h2>
+
+<div class="property-container">
+
+<div class="property">
+<img src="https://via.placeholder.com/250">
+<h3>Luxury Apartment</h3>
+<p>Location: Delhi</p>
+<p>Price: ₹60 Lakhs</p>
+<button>View Details</button>
+</div>
+
+<div class="property">
+<img src="https://via.placeholder.com/250">
+<h3>Modern Villa</h3>
+<p>Location: Mumbai</p>
+<p>Price: ₹1.2 Crore</p>
+<button>View Details</button>
+</div>
+
+<div class="property">
+<img src="https://via.placeholder.com/250">
+<h3>Family House</h3>
+<p>Location: punjab</p>
+<p>Price: ₹80 Lakhs</p>
+<button>View Details</button>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact Seller</h2>
+
+<form>
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<textarea placeholder="Your Message"></textarea><br>
+<button type="submit">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Dream Homes Real Estate</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
